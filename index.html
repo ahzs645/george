@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Macauley &amp; Associates Consulting Inc. — Economic consultants for the energy industry and government</title>
+<meta name="description" content="Macauley &amp; Associates Consulting Inc. — economic consultants for the energy industry and government. George Macauley, economist and lawyer, Victoria, BC.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,600;1,400&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#EAF1DD;
+    --surface:#FBFCF6;
+    --ink:#1A2114;
+    --muted:#566049;
+    --deep:#2E4A1E;
+    --deep-soft:#3C5E29;
+    --accent:#8A571E;
+    --accent-bright:#A8691F;
+    --line:#CFD9BD;
+    --line-strong:#BCC9A6;
+    --maxw:1060px;
+  }
+  *{box-sizing:border-box;}
+  html,body{max-width:100%;overflow-x:hidden;}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Inter",system-ui,sans-serif;font-size:15.5px;line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent);text-decoration:none;}
+  a:hover{color:var(--accent-bright);text-decoration:underline;text-underline-offset:2px;}
+  a:focus-visible{outline:2px solid var(--deep);outline-offset:2px;border-radius:2px;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px;}
+
+  .eyebrow{
+    font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--deep-soft);margin:0 0 12px;
+    display:flex;align-items:center;gap:10px;
+  }
+  .eyebrow::before{content:"";width:20px;height:1px;background:var(--accent-bright);flex:none;}
+
+  /* ---------- masthead ---------- */
+  .masthead{border-bottom:2px solid var(--deep);background:var(--surface);}
+  .masthead .inner{
+    display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;
+    gap:14px 32px;padding:24px 22px 20px;
+  }
+  .brand{flex:1 1 300px;min-width:0;}
+  .brand h1{
+    font-family:"Spectral",Georgia,serif;font-weight:600;
+    font-size:clamp(1.5rem,4.4vw,2.4rem);line-height:1.07;letter-spacing:-.01em;margin:0;
+    overflow-wrap:break-word;
+  }
+  .brand h1 .inc{color:var(--deep);font-style:italic;font-weight:500;}
+  .brand .tag{
+    font-family:"IBM Plex Mono",monospace;font-size:clamp(.6rem,1.7vw,.72rem);
+    letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:10px;
+  }
+  .contact-inline{
+    flex:0 1 auto;min-width:0;
+    font-size:.9rem;line-height:1.5;text-align:right;color:var(--ink);
+    display:grid;gap:2px;overflow-wrap:break-word;
+  }
+  .contact-inline .ck{
+    font-family:"IBM Plex Mono",monospace;font-size:.62rem;letter-spacing:.13em;
+    text-transform:uppercase;color:var(--muted);
+  }
+  .contact-inline a{color:var(--deep);}
+  .contact-inline a:hover{color:var(--accent-bright);}
+  .contact-inline .grp{margin-top:8px;}
+  @media(max-width:720px){
+    .masthead .inner{flex-direction:column;align-items:flex-start;}
+    .brand{flex:none;}
+    .contact-inline{text-align:left;justify-items:start;}
+  }
+
+  /* ---------- body grid ---------- */
+  .grid{display:grid;grid-template-columns:1.25fr 1fr;gap:46px;padding:34px 0 26px;}
+  @media(max-width:820px){ .grid{grid-template-columns:1fr;gap:30px;} }
+
+  h2{font-family:"Spectral",Georgia,serif;font-weight:600;font-size:1.3rem;margin:0 0 14px;letter-spacing:-.005em;}
+
+  ul.bio{list-style:none;margin:0 0 18px;padding:0;}
+  ul.bio li{position:relative;padding:0 0 10px 18px;color:var(--ink);}
+  ul.bio li::before{content:"";position:absolute;left:0;top:.66em;width:6px;height:6px;background:var(--accent-bright);border-radius:50%;}
+  ul.bio li:last-child{padding-bottom:0;}
+
+  .since{margin:0 0 12px;color:var(--ink);}
+
+  .register{display:grid;grid-template-columns:1fr 1fr;gap:0 30px;border-top:1px solid var(--line-strong);}
+  @media(max-width:560px){ .register{grid-template-columns:1fr;} }
+  .register .item{padding:10px 0;border-bottom:1px solid var(--line);}
+  .register .item .name{font-weight:500;color:var(--ink);}
+  .register .item .qual{display:block;color:var(--muted);font-size:.85rem;margin-top:1px;}
+
+  .resume{margin-top:18px;font-weight:500;}
+  .resume a{color:var(--deep);}
+  .resume a:hover{color:var(--accent-bright);}
+
+  .panel{background:var(--surface);border:1px solid var(--line-strong);border-radius:4px;padding:20px 22px;}
+  .panel p{margin:0 0 14px;color:var(--muted);font-size:.92rem;}
+  .panel .src{font-size:.78rem;color:var(--deep-soft);font-family:"IBM Plex Mono",monospace;letter-spacing:.04em;margin:0 0 14px;}
+  .downloads a.file{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    padding:11px 0;border-top:1px solid var(--line);color:var(--ink);font-size:.94rem;
+  }
+  .downloads a.file:first-child{border-top:none;padding-top:2px;}
+  .downloads a.file:hover{color:var(--deep);text-decoration:none;}
+  .downloads a.file .label{font-weight:500;}
+  .downloads a.file .kind{
+    font-family:"IBM Plex Mono",monospace;font-size:.62rem;letter-spacing:.07em;text-transform:uppercase;
+    color:var(--muted);border:1px solid var(--line-strong);border-radius:2px;padding:2px 7px;flex:none;
+  }
+  .downloads a.file:hover .kind{border-color:var(--deep);color:var(--deep);}
+
+  footer{border-top:1px solid var(--line);}
+  .foot{
+    display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;justify-content:space-between;
+    padding:16px 22px 24px;
+    font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.06em;
+    color:var(--muted);text-transform:uppercase;
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap inner">
+    <div class="brand">
+      <h1>Macauley &amp; Associates <span class="inc">Consulting Inc.</span></h1>
+      <div class="tag">Economic consultants · Energy industry &amp; government</div>
+    </div>
+    <div class="contact-inline">
+      <div class="ck">Office</div>
+      <div>742 Hampshire Road<br>Victoria, BC, Canada&nbsp; V8S&nbsp;4S4</div>
+      <div class="grp"><span class="ck">Phone</span> &nbsp;<a href="tel:+12508128148">(250) 812-8148</a></div>
+      <div><span class="ck">Email</span> &nbsp;<a href="mailto:Office@macauley.ca">Office@macauley.ca</a></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="grid">
+
+    <section aria-labelledby="people-h">
+      <p class="eyebrow">Key personnel</p>
+      <h2 id="people-h">George Macauley</h2>
+      <ul class="bio">
+        <li>George is a trained economist and lawyer.</li>
+        <li>George has a long involvement with development of applications using Oracle (since 1990) and in financial / economic modelling.</li>
+      </ul>
+
+      <p class="since">Has consulted to the BC provincial government and private industry since 1991 in relation to:</p>
+      <div class="register">
+        <div class="item"><span class="name">Oil and gas</span><span class="qual">economic</span></div>
+        <div class="item"><span class="name">Aboriginal affairs</span><span class="qual">Canada/BC cost sharing, land and resource, negotiation support</span></div>
+        <div class="item"><span class="name">Justice transformation</span><span class="qual">economic</span></div>
+        <div class="item"><span class="name">Carbon offsets</span><span class="qual">procurement</span></div>
+        <div class="item"><span class="name">Forests</span><span class="qual">economic, policy, GIS</span></div>
+        <div class="item"><span class="name">Procurement processes</span><span class="qual">&nbsp;</span></div>
+        <div class="item"><span class="name">Gaming</span><span class="qual">economic</span></div>
+        <div class="item"><span class="name">General policy development</span><span class="qual">&nbsp;</span></div>
+      </div>
+
+      <p class="resume"><a href="CV_GeorgeMacauley_General_Current.pdf">George Macauley&rsquo;s résumé&nbsp;→</a></p>
+    </section>
+
+    <section aria-labelledby="data-h">
+      <p class="eyebrow">BC Energy Regulator data</p>
+      <div class="panel">
+        <p>Download a copy of the Excel workbook for viewing British Columbia natural gas drilling and production information by well.</p>
+        <p class="src">Based on data publicly available from the BC Energy Regulator (formerly the Oil and Gas Commission) website.</p>
+        <div class="downloads">
+          <a class="file" href="BCER_Data_Viewer_2024_09_SEP-19.pdf"><span class="label">Documentation</span><span class="kind">PDF</span></a>
+          <a class="file" href="http://www.macauley.ca/View_BCER_Data_Most_Recent.xlsm"><span class="label">Viewer (MS Excel workbook)</span><span class="kind">XLSM</span></a>
+          <a class="file" href="http://www.macauley.ca/DBS_BCER_Data_2024_09_SEP_10.accdb"><span class="label">September 2024 Database</span><span class="kind">ACCDB</span></a>
+          <a class="file" href="http://www.macauley.ca/DBS_BCER_Data_Most_Recent.accdb"><span class="label">Most Recent Database</span><span class="kind">ACCDB</span></a>
+          <a class="file" href="Instructions.pdf"><span class="label">Instructions for Installing</span><span class="kind">PDF</span></a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="yr"></span> Macauley &amp; Associates Consulting Inc.</span>
+    <span>Updated 11-JUN-2026</span>
+  </div>
+</footer>
+
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>
